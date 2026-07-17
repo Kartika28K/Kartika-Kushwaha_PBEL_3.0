@@ -32,13 +32,13 @@ WattWise AI is a Machine Learning-powered web application that predicts househol
 
 
 
-\### Programming Language
+\Programming Language
 
 \- Python 3
 
 
 
-\### Machine Learning
+\Machine Learning
 
 \- Scikit-learn
 
@@ -46,7 +46,7 @@ WattWise AI is a Machine Learning-powered web application that predicts househol
 
 
 
-\### Data Processing
+\Data Processing
 
 \- Pandas
 
@@ -54,19 +54,19 @@ WattWise AI is a Machine Learning-powered web application that predicts househol
 
 
 
-\### Web Framework
+\Web Framework
 
 \- Streamlit
 
 
 
-\### Weather API
+\Weather API
 
 \- Open-Meteo API
 
 
 
-\### Visualization
+\Visualization
 
 \- Streamlit Metrics \& Components
 
