@@ -6,6 +6,13 @@ Smart Home Energy Consumption Predictor
 
 WattWise AI is a Machine Learning-powered web application that predicts household energy consumption using \*\*live weather data\*\*, \*\*household activity\*\*, and \*\*time-based features\*\*. The application also estimates daily electricity cost and provides personalized energy-saving recommendations.
 
+Live Demo
+🔗 Streamlit App:https://kartika28k-kartika-kushwaha-pbel-3-0-app-kskmfu.streamlit.app/
+
+<img width="1000" height="500" alt="Screenshot 2026-07-17 150458" src="https://github.com/user-attachments/assets/2d28994d-6974-4277-bf0c-18ad6ebebe18" />
+<img width="1000" height="500" alt="Screenshot 2026-07-17 150510" src="https://github.com/user-attachments/assets/883063f6-b718-401b-ae18-697a89bef354" />
+
+
 
 
 📌 Features
